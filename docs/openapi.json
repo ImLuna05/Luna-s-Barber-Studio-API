@@ -7,8 +7,8 @@
   },
   "servers": [
     {
-      "url": "/",
-      "description": "Servidor actual (Local o Producción en Railway)"
+      "url": "https://luna-s-barber-studio-api-production.up.railway.app",
+      "description": "Servidor de producción en Railway"
     },
     {
       "url": "http://localhost:3000",
